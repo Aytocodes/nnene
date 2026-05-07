@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:whitesmoke;
+color:#333;
+}
+
+
+header{
+background:#ff4f81;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ffe4ec;
+}
+
+
+
+.home{
+height:90vh;
+background:url(back.jpg) center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.home-content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:12px;
+color:white;
+max-width:700px;
+}
+
+.home-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.home-content p{
+font-size:20px;
+margin-bottom:20px;
+line-height:1.6;
+}
+
+.home-content button{
+padding:15px 30px;
+background:#ff4f81;
+border:none;
+color:white;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+
+
+section{
+padding:60px 10%;
+}
+
+
+section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:30px;
+color:hotpink;
+
+}
+
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+text-align:center;
+padding-bottom:20px;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px 0;
+}
+
+.card p{
+font-size:20px;
+color:#ff4f81;
+margin-bottom:10px;
+}
+
+.card button{
+padding:12px 20px;
+background:#ff4f81;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+
+.product-detail{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.product-detail img{
+width:300px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+
+
+.about{
+background:#fff0f5;
+border-radius:12px;
+padding:40px;
+text-align:center;
+line-height:1.8;
+font-size:18px;
+}
+
+
+
+.contact{
+background:white;
+padding:40px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+.cart{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cart ul{
+list-style:none;
+margin-top:20px;
+}
+
+.cart li{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+.cart button{
+margin-top:20px;
+padding:12px 20px;
+background:#ff4f81;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+
+.checkout{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.checkout input,
+.checkout select{
+width:80%;
+max-width:500px;
+padding:14px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.checkout button{
+padding:14px 25px;
+background:#ff4f81;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+
+footer{
+background:#ff4f81;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+
+
+@media(max-width:768px){
+
+.home-content h1{
+font-size:38px;
+}
+
+nav{
+margin-top:10px;
+}
+
+}
+
+</style>
+</head>
+<body>
+	<header>
+
+<div class="logo">Bloom Flowers</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="details.html">Product Detail</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="cart.html">Cart</a>
+<a href="checkout.html">Checkout</a>
+</nav>
+
+</header>
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="contact">
+
+<p>Email: bloomflowers@gmail.com</p>
+<p>Phone: +266 59947492</p>
+<p>Location: Maseru, Lesotho</p>
+
+<p>
+For flower orders, event decorations, or customer support, contact us anytime.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bloom Flowers Shop | All Rights Reserved</p>
+
+</footer>
+</body>
+</html>
